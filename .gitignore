@@ -1,0 +1,8 @@
+# Ignore Database
+warehouse.db
+
+# Ignore Python environments and cache
+__pycache__/
+.venv/
+venv/
+.DS_Store
