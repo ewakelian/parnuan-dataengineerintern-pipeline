@@ -20,7 +20,7 @@
 | :--- | :--- | :--- | :--- |
 | `stg_generations` | 1 LLM Generation log | `id` | ข้อมูล Log ที่ผ่านการ Clean และ Deduped แล้ว |
 | `stg_events` | 1 App Event | `event_id` | ข้อมูลการใช้งาน App ที่มีการ Normalize Timezone |
-| `fct_transactions` | **1 Extracted Transaction** | `generation_id` | ข้อมูลธุรกรรมที่ AI แกะออกมาได้ (1 generation อาจมีหลาย transactions) |
+| `fct_transactions` | 1 Extracted Transaction | `generation_id` | ข้อมูลธุรกรรมที่ AI แกะออกมาได้ (1 generation อาจมีหลาย transactions) |
 | `dim_users` | 1 User | `user_id` | ข้อมูลพื้นฐานของผู้ใช้งานและ Platform แรกที่เริ่มใช้ |
 | `fct_user_daily` | 1 User / 1 Day | `user_id`, `date` | ตารางสรุปยอดการใช้งานและจำนวนเงินรวมรายวันของผู้ใช้แต่ละคน |
 
