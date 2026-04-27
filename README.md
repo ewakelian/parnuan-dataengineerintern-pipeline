@@ -1,7 +1,7 @@
 # Assignment 1 — Transactions Pipeline & Data Quality
 
 **Position:** Data Engineer (Intern/Junior) @**Parnuan (ป้านวล)**
-**Candidate Name:** [Singhanart Chaichimplee]
+**Candidate Name:** Singhanart Chaichimplee
 
 ## 1. Approach (แนวทางการทำงาน)
 โปรเจกต์นี้ใช้แนวคิด **ELT (Extract, Load, Transform)** โดยใช้ **DuckDB** เป็นหัวใจหลักในการประมวลผลข้อมูล เนื่องจากมีความรวดเร็วในการจัดการไฟล์ CSV และมีฟังก์ชันจัดการ JSON
